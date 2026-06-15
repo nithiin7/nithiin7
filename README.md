@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&duration=3000&pause=1000&color=6366F1&center=true&vCenter=true&random=false&width=640&lines=Hi+there%2C+I%27m+Nithin+%F0%9F%91%8B;AI+Innovator+%26+Software+Engineer;Building+Intelligent+Digital+Experiences" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=36&duration=3000&pause=1000&color=6366F1&center=true&vCenter=true&random=false&width=640&lines=Hi+there%2C+I%27m+Nithin+%F0%9F%91%8B;AI+Innovator+%26+Software+Engineer;Building+Intelligent+Digital+Experiences" alt="Typing SVG" />
 
 <br/>
 
@@ -50,12 +50,13 @@
 </div>
 
 <div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com?user=nithiin7&theme=tokyonight&hide_border=true" />
+  <img src="https://streak-stats.demolab.com?user=nithiin7&theme=tokyonight&hide_border=true" />
 </div>
 
 ---
 
 <div align="center">
-  <i>Got a project? Let's build something great →</i>
-  <a href="https://portfolio-nithin.vercel.app/contact"><b> Book a call</b></a>
+  <i>Let's connect →</i>
+  <a href="https://linkedin.com/in/nithin-p7"><b>LinkedIn</b></a> &nbsp;·&nbsp;
+  <a href="https://portfolio-nithin.vercel.app/contact"><b>Portfolio</b></a>
 </div>
