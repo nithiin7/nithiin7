@@ -49,10 +49,6 @@
   <img height="155" src="https://github-readme-stats.vercel.app/api/top-langs/?username=nithiin7&layout=compact&theme=tokyonight&hide_border=true&langs_count=6" />
 </div>
 
-<div align="center">
-  <img src="https://streak-stats.demolab.com?user=nithiin7&theme=tokyonight&hide_border=true" />
-</div>
-
 ---
 
 <div align="center">
